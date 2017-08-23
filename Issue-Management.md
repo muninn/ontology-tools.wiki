@@ -7,7 +7,8 @@ Issue status should be updated regularly with current state of issue when applic
 * type:bug
 * type:feature
 * type:idea
-* type:invalid _- includes duplicate issues that are to be closed_
+* type:duplicate
+* type:invalid 
 * type:support
 * type:task
 
