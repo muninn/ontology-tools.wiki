@@ -1,25 +1,31 @@
-Scheme for tagging issues(beta)
+# Scheme for tagging issues(beta)
+Here's scheme of how issues should be tagged.
+Every issue must be labelled with a type, priority, status and project. Issue Status is pending whether the issue is accepted to be acted upon, so without confirmation it should be status needs confirmation to alert attention towards it.
+Issue status should be updated regularly with current state of issue when applicable.
 
-**Issue Type**
+## Issue Type
 * type:bug
 * type:feature
 * type:idea
-* type:invalid
+* type:invalid _- includes duplicate issues that are to be closed_
 * type:support
 * type:task
 
-**Issue Priority**
+## Issue Priority
 * priority:low
 * priority:normal
 * priority:high
 
-**Issue Status**
+## Issue Status
 (These labels describe an issue's state in a defined workflow.)
+* status:needs confirmation
 * status:confirmed
-* status:in-progress
+* status:in-progress _- assumed to have been confirmed_
 * status:deferred
 * status:incomplete
 * status:rejected
+* status:resolved
 
-**Project**
+## Project
 * project:Document Generator
+* project:misc
