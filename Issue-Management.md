@@ -8,7 +8,8 @@ Issue status should be updated regularly with current state of issue when applic
 * type:feature
 * type:idea
 * type:duplicate
-* type:invalid 
+* type:invalid
+* type:enhancement 
 * type:support
 * type:task
 
