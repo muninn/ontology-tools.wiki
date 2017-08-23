@@ -1,6 +1,6 @@
 Scheme for tagging issues(beta)
 
-**issue type**
+**Issue Type**
 * type:bug
 * type:feature
 * type:idea
@@ -8,12 +8,12 @@ Scheme for tagging issues(beta)
 * type:support
 * type:task
 
-**issue priority**
+**Issue Priority**
 * priority:low
 * priority:normal
 * priority:high
 
-**issue status**
+**Issue Status**
 (These labels describe an issue's state in a defined workflow.)
 * status:confirmed
 * status:in-progress
@@ -21,5 +21,5 @@ Scheme for tagging issues(beta)
 * status:incomplete
 * status:rejected
 
-**project**
+**Project**
 * project:Document Generator
