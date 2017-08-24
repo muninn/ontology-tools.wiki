@@ -4,30 +4,36 @@ Every issue must be labelled with a type, priority, status and project. Issue St
 Issue status should be updated regularly with current state of issue when applicable.
 
 ## Issue Type
-* type:bug
-* type:feature
-* type:idea
-* type:duplicate
-* type:invalid
-* type:enhancement 
-* type:support
-* type:task
+* **type:idea**
+* **type:feature**
+* **type:enhancement**
+
+***
+
+* **type:bug**
+* **type:duplicate**
+* **type:invalid**
+
+***
+
+* **type:support**
+* **type:task**
 
 ## Issue Priority
-* priority:low
-* priority:normal
-* priority:high
+* **priority:low**
+* **priority:normal**
+* **priority:high**
 
 ## Issue Status
 (These labels describe an issue's state in a defined workflow.)
-* status:needs confirmation
-* status:confirmed
-* status:in-progress _- assumed to have been confirmed_
-* status:deferred
-* status:incomplete
-* status:rejected
-* status:resolved
+* **status:needs confirmation**
+* **status:confirmed**
+* **status:in-progress** _- assumed to have been confirmed_
+* **status:deferred**
+* **status:incomplete**
+* **status:rejected**
+* **status:resolved**
 
 ## Project
-* project:Document Generator
-* project:misc
+* **project:Document Generator**
+* **project:misc**
